@@ -1,0 +1,29 @@
+screenspace_general
+{
+	$pixshader "SMAAEdgeDetectionColor_ps30"
+	$vertexshader "SMAAEdgeDetection_vs30"
+
+	$basetexture "_rt_FullFrameFB"
+
+	$writealpha 1
+	$ignorez        1
+	$fix_fb         32768
+	"<dx90"
+	{
+		$no_draw 1
+	}
+	
+	$copyalpha                 	1
+	$writealpha			1
+
+	$linearread_basetexture    1
+	Proxies
+	{
+		Equals
+		{
+			srcVar1			$fix_fb
+			resultVar		$flags2
+		}
+	}
+}
+

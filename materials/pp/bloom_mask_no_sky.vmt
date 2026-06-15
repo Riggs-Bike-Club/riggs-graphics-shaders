@@ -1,0 +1,32 @@
+screenspace_general
+{
+	$pixshader 			"bloom_mask_no_sky_ps30"
+	$vertexshader 		"pp_vs30"
+	
+	"$basetexture" 		"_rt_fullframefb"
+	$texture1 	"_rt_WPDepth"
+	//$linearwrite 1 //sRGB
+	//$LINEARREAD_BASETEXTURE 1
+
+	$c0_x 1
+	$c0_y 0.1
+	$c0_z 0.5
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+
+	$fix_fb         32768
+
+	Proxies
+	{
+		Equals
+		{
+			srcVar1			$fix_fb
+			resultVar		$flags2
+		}
+	}
+}
+
+

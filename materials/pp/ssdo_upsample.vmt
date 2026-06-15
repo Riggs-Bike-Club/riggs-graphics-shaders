@@ -1,0 +1,33 @@
+screenspace_general
+{
+	$pixshader 		"ssdo_upsampling_ps30"
+	$vertexshader		"pp_vs30"
+
+	$basetexture 		"_rt_WPDepth"
+	$texture1		"_rt_SSDO"
+	$texture2		"_rt_halfDepth"
+	$texture3		"_rt_FullFrameFB"
+	//$texture3		"tools/toolsblack"
+	//$texture3		"lights/white"
+	//$texture3 		"grey"
+
+	//$linearread_texture3 1
+
+
+	$texture4 		"_rt_NormalsTangents"
+	$texture5		"_rt_Bump"
+	
+	$c1_x 0.5
+	$c2_x 0
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+
+	$linearread_texture5 1
+	//$linearwrite 1
+
+}
+
+

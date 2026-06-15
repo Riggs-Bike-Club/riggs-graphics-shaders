@@ -1,0 +1,30 @@
+screenspace_general
+{
+	$pixshader 		"velocitywrite_ps30"
+	$vertexshader 	"velocitywrite_vs30"
+	
+	"<dx90"
+	{
+		$no_draw 1
+	}
+	
+	$c0_x 1
+	$c0_y 1
+	$dev_flags2 130
+	$znearer 1
+	$nodecal 1
+	$decal 1
+
+	$copyalpha 1
+	$writealpha 1
+	
+	Proxies
+	{
+		Equals
+		{
+			srcVar1		$dev_flags2
+			resultVar		$flags2
+		}
+	}
+
+}

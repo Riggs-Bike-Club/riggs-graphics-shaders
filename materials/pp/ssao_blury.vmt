@@ -1,0 +1,23 @@
+screenspace_general
+{
+	$pixshader 		"ssao_blury_ps30"
+	$vertexshader		"pp_vs30"
+
+	$basetexture 		"_rt_SSAO_filter"
+	$texture1		"_rt_WPDepth"
+
+	$c0_x 1
+	$c1_x 1
+	$c2_x 15
+	$c2_y 0
+
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+
+
+}
+
+

@@ -1,0 +1,21 @@
+screenspace_general
+{
+	$pixshader 		"ssss_medium_ps30"
+	$vertexshader		"pp_vs30"
+	
+	$basetexture		"_rt_godrays_mask"
+	$texture1		"_rt_WPDepth"
+
+	$copyalpha 1
+	$writealpha 1
+
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+
+	
+}
+
+

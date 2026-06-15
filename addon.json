@@ -1,0 +1,28 @@
+{
+  "title": "Riggs' Bike Club - Graphics & Shader Pack",
+  "type": "effects",
+  "tags": [
+    "scenic",
+    "realism"
+  ],
+  "ignore": [
+    "*.rar",
+    "*.otf",
+    "*.qc",
+    "*.smd",
+    "*.mp4",
+    "*.gif",
+    ".*bak",
+    "*.gif.bak",
+    "*.fdg",
+    "*fgd",
+    "*.h;s;",
+    "*.hlsl",
+    "*.h",
+    "*.exe",
+    "*.bat",
+    "media/*",
+    "dupes/*",
+    "comparison.md"
+  ]
+}

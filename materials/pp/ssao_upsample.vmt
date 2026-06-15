@@ -1,0 +1,15 @@
+screenspace_general
+{
+	$pixshader 		"ssao_upsampling_ps30"
+	$vertexshader		"pp_vs30"
+
+	$basetexture 		"_rt_WPDepth"
+	$texture1		"_rt_SSAO"
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+}
+
+

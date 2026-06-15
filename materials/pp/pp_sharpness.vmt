@@ -1,0 +1,21 @@
+screenspace_general
+{
+	$pixshader 		"sharpness_ps30"
+	$vertexshader 	"pp_vs30"
+	
+	$basetexture 		"_rt_FullFrameFB"
+	$fix_fb         32768
+	"<dx90"
+	{
+		$no_draw 1
+	}
+
+	Proxies
+	{
+		Equals
+		{
+			srcVar1		$fix_fb
+			resultVar		$flags2
+		}
+	}
+}

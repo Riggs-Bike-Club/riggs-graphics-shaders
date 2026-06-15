@@ -1,0 +1,28 @@
+screenspace_general
+{
+	$pixshader 		"ddof_combine_ps30"
+	$vertexshader 	"pp_vs30"
+
+	$basetexture		"_rt_FullFrameFB"
+	$texture1 		"_rt_DoF_near"
+	$texture2		"_rt_CoC"
+	$texture3 		"_rt_DoF_far"
+	
+	$c0_x 1
+	$c0_y 1
+
+	$c0_z 1
+
+	$c0_w 1
+
+	$ignorez 		1
+	$nofog 		1
+	$nodecal 		1
+	$no_fullbright 	1
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+}
+

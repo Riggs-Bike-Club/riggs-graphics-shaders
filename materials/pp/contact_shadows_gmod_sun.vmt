@@ -1,0 +1,42 @@
+screenspace_general_8tex
+{
+	$pixshader 		"contact_shadows_weapon_sun_ps30"
+	$vertexshader		"pp_vs30"
+
+	$baseTexture 	"_rt_WPDepth"
+	$texture1	"_rt_Bump"
+	//$texture3	"_rt_ContactShadowsEmissive2"
+	$texture3 	"_rt_SSDO"
+	$texture4	"_rt_PowerOfTwoFB"
+	$texture5	"_rt_FullFrameFB"
+	$texture6 	"_rt_normalstangents"
+
+	
+	$c1_y 3 // thickness
+	$c2_w -0.05 // thickness2
+
+	
+
+	$c1_x 2 // max_distance
+	"$c1_w" 1 // power
+	$c1_z 0.00003  // g_sss_max_delta_from_original_depth
+
+	
+	$c2_x 0.
+
+	$c2_y 128
+	$c3_x 10
+
+	
+
+	$c2_z 0.01
+	
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+	
+}
+
+

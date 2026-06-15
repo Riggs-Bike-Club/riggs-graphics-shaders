@@ -1,0 +1,19 @@
+screenspace_general
+{
+	$pixshader 		"ssss_filter_v_ps30"
+	$vertexshader		"pp_vs30"
+	$basetexture 		"_rt_SSSS"
+
+	$copyalpha 1
+	$writealpha 1
+	
+	"<dx90"
+	{
+		$no_draw 1
+	}
+
+
+
+}
+
+

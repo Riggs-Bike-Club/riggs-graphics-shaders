@@ -1,0 +1,5 @@
+// Military Conflict Vietam texture, Addon material
+UnlitGeneric
+{
+	$basetexture 		"sky/stars"
+}

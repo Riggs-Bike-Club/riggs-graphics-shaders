@@ -1,0 +1,13 @@
+screenspace_general
+{
+	$pixshader "hbao_medium_ps30"
+	$vertexshader "hbao_vs30"
+	
+	$basetexture "_rt_WPDepth"
+	$texture1 "texture_samples\noise_ssao" // noise map
+	$texture2	"_rt_Bump"
+	$texture3	"_rt_NormalsTangents"
+	
+	$copyalpha 1
+	$writealpha 1
+}

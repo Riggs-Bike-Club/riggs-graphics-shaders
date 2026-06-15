@@ -1,0 +1,40 @@
+screenspace_general // _8tex
+{
+	$pixshader 		"skydome_ps30"
+	$vertexshader 	"skydome_vs30"
+	
+	$basetexture			"_rt_WPDepth"
+	$texture1 			"volumetric_clouds/noiseShape_packed"
+	$texture2 			"volumetric_clouds/noiseErosion_packed"
+	$texture3			"skybox/starfield"
+
+	//$texture3 			"volumetric_clouds/weathermap"
+
+	// curl noise
+
+	$ignorez 1
+	$model 1
+	$nofog 		1
+	$nodecal 		1
+	$no_fullbright 	1
+	//$nocull 1
+
+	$dev_flags2 130
+
+	Proxies
+	{
+		Equals
+		{
+			srcVar1		$dev_flags2
+			resultVar		$flags2
+		}
+	}
+
+
+	"<dx90"
+	{
+		$no_draw 1
+	}
+
+}
+
